@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hapsira e Komenteve</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hapsira e Komenteve</h1>
+            <p class="subtitle">Ndaj mendimet e tua me te tjeret.Pjesa me e bukur - Ke mundesi ti ruash ato .</p>
+        </header>
+        
+        <div class="main-content">
+            <section class="comment-form-section">
+                <h2>Jep nje koment</h2>
+                <form id="commentForm">
+                    <div class="form-group">
+                        <label for="name">EMRI:</label>
+                        <input type="text" id="name" placeholder="Vendos emrin!" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="comment">Komenti yt:</label>
+                        <textarea id="comment" placeholder="Shkruaj komentin tend!" required></textarea>
+                    </div>
+                    
+                    <button type="submit">Posto komentin </button>
+                </form>
+                
+                <div class="file-actions">
+                    <button class="export-btn" id="exportBtn">Eksporto komentet e tua</button>
+                    <button class="import-btn" id="importBtn">Importo komentet e tua</button>
+                    <button class="clear-btn" id="clearBtn">Fshij te gjitha komentet</button>
+                </div>
+            </section>
+            
+            <section class="comments-section">
+                <h2>Komentet (<span id="commentCount">0</span>)</h2>
+                <div id="commentsList">
+                    <!-- Comments will be displayed here -->
+                </div>
+            </section>
+        </div>
+        
+    </div>
+    
+    <div class="notification" id="notification"></div>
+    
+    <!-- Hidden file input for import functionality -->
+    <input type="file" id="fileInput" style="display: none;" accept=".json">
+    <script src="index.js"></script>
+</body>
+</html>
